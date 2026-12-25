@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پڕۆ مۆبایل | کڕین و فرۆشتنا مۆبایلان</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- سەرپەڕ (Navbar) -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">پڕۆ <span>مۆبایل</span></h1>
+            <nav>
+                <a href="#home">سەرەکی</a>
+                <a href="#gallery">وێنە</a>
+                <a href="#phones">مۆبایل</a>
+                <button id="cart-btn" class="cart-btn">سەبەتە (<span id="cart-count">0</span>)</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بەشێ سەرەکی (Hero) -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>باشترین مۆبایل ب گونجایترین بها</h2>
+            <p>مۆبایلێن نوی و کارئینای ب گرەنتی و کوالیتیا بلند ل دهۆکێ</p>
+            <a href="#phones" class="btn-primary">سەحکە مۆبایلان</a>
+        </div>
+    </section>
+
+    <!-- گالەريا وێنێن مۆبایلان + کلیکی ڕاستەوخۆ بۆ WhatsApp -->
+    <section id="gallery" class="container phones-section">
+        <div class="section-header">
+            <h3>وێنێن مۆبایلێن بەرچاڤ</h3>
+        </div>
+        <div class="phone-grid">
+            <a class="phone-card" href="https://wa.me/9647509301077?text=%D8%B3%D9%84%D8%A7%D9%81%D8%8C%20%D8%AF%D8%AE%D9%88%D8%A7%D8%B2%D9%85%20%D8%B2%D8%A7%D9%86%DB%8C%D8%A7%D8%B1%DB%8C%D8%A7%20%D9%84%D8%B3%D8%B1%20iPhone%2015%20Pro%20Max%20%D9%88%DB%95%D8%B1%DA%AF%D8%B1%D9%85" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">
+                <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80" alt="iPhone 15 Pro Max" class="phone-img">
+                <div class="phone-info">
+                    <span class="phone-badge">Apple</span>
+                    <h4>iPhone 15 Pro Max</h4>
+                    <p class="phone-specs">کلیک بکە بۆ WhatsApp (07509301077)</p>
+                </div>
+            </a>
+
+            <a class="phone-card" href="https://wa.me/9647509301077?text=%D8%B3%D9%84%D8%A7%D9%81%D8%8C%20%D8%AF%D8%AE%D9%88%D8%A7%D8%B2%D9%85%20%D8%B2%D8%A7%D9%86%DB%8C%D8%A7%D8%B1%DB%8C%D8%A7%20%D9%84%D8%B3%D8%B1%20Samsung%20S24%20Ultra%20%D9%88%DB%95%D8%B1%DA%AF%D8%B1%D5%85" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=600&q=80" alt="Samsung S24 Ultra" class="phone-img">
+                <div class="phone-info">
+                    <span class="phone-badge">Samsung</span>
+                    <h4>Samsung S24 Ultra</h4>
+                    <p class="phone-specs">کلیک بکە بۆ WhatsApp (07509301077)</p>
+                </div>
+            </a>
+
+            <a class="phone-card" href="https://wa.me/9647509301077?text=%D8%B3%D9%84%D8%A7%D9%81%D8%8C%20%D8%AF%D8%AE%D9%88%D8%A7%D8%B2%D9%85%20%D8%B2%D8%A7%D9%86%DB%8C%D8%A7%D8%B1%DB%8C%D8%A7%20%D9%84%D8%B3%D8%B1%20Xiaomi%2014%20Ultra%20%D9%88%DB%95%D8%B1%DA%AF%D8%B1%D5%85" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=600&q=80" alt="Xiaomi 14 Ultra" class="phone-img">
+                <div class="phone-info">
+                    <span class="phone-badge">Xiaomi</span>
+                    <h4>Xiaomi 14 Ultra</h4>
+                    <p class="phone-specs">کلیک بکە بۆ WhatsApp (07509301077)</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- بەشێ فلتەر و مۆبایلان -->
+    <section id="phones" class="container phones-section">
+        <div class="section-header">
+            <h3>لیستا مۆبایلێن بەردەست</h3>
+            <div class="filters">
+                <button class="filter-btn active" data-brand="all">هەمی</button>
+                <button class="filter-btn" data-brand="Apple">Apple</button>
+                <button class="filter-btn" data-brand="Samsung">Samsung</button>
+                <button class="filter-btn" data-brand="Xiaomi">Xiaomi</button>
+            </div>
+        </div>
+
+        <div id="phone-grid" class="phone-grid"></div>
+    </section>
+
+    <!-- پەنجەرا سەبەتێ (Cart Modal) -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>سەبەتا کڕینێ</h3>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="modal-footer">
+                <h4>کۆمێ گشتی: <span id="cart-total">$0</span></h4>
+                <button id="checkout-btn" class="btn-primary">تمامکرنا داخوازیێ</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 پڕۆ مۆبایل - هەمی ماف پاراستینە | WhatsApp: 07509301077</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
